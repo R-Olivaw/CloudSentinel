@@ -1,0 +1,11 @@
+{
+  "scene_id": "cloud-1122",
+  "cloud_cover": 2.7,
+  "bands": [
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "tile": "T18XYZ",
+  "processed": true
+}
