@@ -1,0 +1,11 @@
+{
+  "scene_id": "dataset-1185",
+  "cloud_cover": 79.5,
+  "bands": [
+    "B01",
+    "B02",
+    "B03"
+  ],
+  "tile": "T19XYZ",
+  "processed": true
+}
