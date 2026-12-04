@@ -83,6 +83,10 @@ class S2PixelCloudDetector:
                 " `data[np.newaxis, ...]`."
             )
             raise ValueError(msg)
+        # An empty raster would otherwise fail deeper in the classifier with an error that
+        # does not mention the shape the caller actually passed.
+        if data.shape[1] == 0 or data.shape[2] == 0:
+            raise ValueError(f"Data has an empty spatial dimension: shape {data.shape}.")
 
     def get_cloud_probability_maps(self, data: np.ndarray, **kwargs: Any) -> np.ndarray:
         """
